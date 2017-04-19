@@ -54,7 +54,7 @@ Assignment Operators:
 
 For an example to show these operators we’re going to use x and y for examples. Let’s make x = 2 and y = 19
 
-= operator. The = just means something is equal to something else. So x = y, so x = 19.
+=   operator. The = just means something is equal to something else. So x = y, so x = 19.
 += means it adds a value. x += y means 2 + 19 which would be 21.
 -= means it subtracts the value. x -= y would be -17.
 *= means it multiplies. x *= y would be 38.
