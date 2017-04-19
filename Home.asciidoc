@@ -42,10 +42,10 @@ var is used for variable. If you want to make x a variable, then you would call 
 
 Arithmetic Operators:
 
- is  addition
-is subtraction 
- is multiplication
-/   is division
++ is  addition
+- is subtraction 
+* is multiplication
+/ is division
 %  is division remainder 
 ++ is an increment which is plus 1.
 - - is a decrement which is minus 1.
