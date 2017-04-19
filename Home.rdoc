@@ -1,6 +1,7 @@
 = Basic JavaScript Tutorial 
 
 
+
 This tutorial is going to be a quick and basic tutorial on the console, operators and decision making used in Vanilla JavaScript.
 
 JavaScript is a programming language that used for websites and apps. It is an essential skill for web designers, developers and software developers. JavaScript is used for making sites dynamic and move and come to life.
