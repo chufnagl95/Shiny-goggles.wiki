@@ -1,5 +1,5 @@
 == Conditional Statements:
-
+image::https://www.codeproject.com/KB/codegen/838399/if-else-flowchart.gif[flowchart]
  var num1 = 8;
  var num2 = 8; 
         if(num1 < num2){
