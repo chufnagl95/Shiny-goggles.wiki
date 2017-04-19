@@ -1,3 +1,6 @@
+<img src="http://res.cloudinary.com/demo/image/upload/bn_bg_wide.jpg" alt="alt text" width="800px" height="300px">
+
+
 === Arithmetic Operators:
 
   + is addition
