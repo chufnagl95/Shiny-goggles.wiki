@@ -37,6 +37,7 @@ document.querySelector(‘.paragraph’).style.backgroundColor = “blue”; and
 There is also the method document.getElementById which would grab the item’s id. It works the same way as the querySelector but just uses the id and not the class. 
 
 The next topic will be decision making but before we get to that, we’re going to go over the operators that JS uses. In these examples we’re going to use strings and numbers. Strings are series of characters that are container in quotations. Such as “Wolf”. 
-image::https://cdn.programiz.com/sites/tutorial2program/files/c-strings.jpg[string]
+
+https://cdn.programiz.com/sites/tutorial2program/files/c-strings.jpg
 
 var is used for variable. If you want to make x a variable, then you would call it ‘var x’ and then give it a value. 
