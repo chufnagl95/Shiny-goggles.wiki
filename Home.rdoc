@@ -1,4 +1,4 @@
-Basic JavaScript Tutorial 
+= Basic JavaScript Tutorial 
 
 
 This tutorial is going to be a quick and basic tutorial on the console, operators and decision making used in Vanilla JavaScript.
@@ -115,9 +115,8 @@ OR
       if( age > 14 ){
                console.log(“Qualifies for driving");
       }else{
-	  
-	console.log(“Not qualified for driving”);
-}
+               console.log(“Not qualified for driving”);
+      }
 
 If/else statements can be used for much, much though. For pictures that have links to show the image, you can use if/else statements to stay something like if the image is shown to have an option to hide the image. 
 
