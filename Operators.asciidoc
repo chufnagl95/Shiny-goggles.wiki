@@ -1,4 +1,4 @@
-image::http://res.cloudinary.com/demo/image/upload/bn_bg_wide.jpg[width:1200px][height:200px]
+image::http://res.cloudinary.com/demo/image/upload/bn_bg_wide.jpg[width:1200px]
 
 === Arithmetic Operators:
 
