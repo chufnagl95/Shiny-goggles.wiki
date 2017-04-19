@@ -40,7 +40,7 @@ The next topic will be decision making but before we get to that, we’re going 
 var is used for variable. If you want to make x a variable, then you would call it ‘var x’ and then give it a value. 
 
 
-Arithmetic Operators:
+=== Arithmetic Operators:
 
  + is addition
  - is subtraction 
@@ -50,7 +50,7 @@ Arithmetic Operators:
  ++ is an increment which is plus 1.
  -- is a decrement which is minus 1.
 
-Assignment Operators:
+=== Assignment Operators:
 
 For an example to show these operators we’re going to use x and y for examples. Let’s make x = 2 and y = 19
 
@@ -60,7 +60,7 @@ For an example to show these operators we’re going to use x and y for examples
  *= means it multiplies. x *= y would be 38.
  /= means it divides. x /= y would be 0.105.
 
-Comparison Operators:
+=== Comparison Operators:
 
  = was where something was just equal to something else.
  == means equal in value. If x is 2 and you say x == 10, then returns false.  
@@ -73,14 +73,14 @@ Comparison Operators:
  >= means equal to or greater than. If x = 2, then x >= 5 would be false. 
  <= means equal to or less than. If x = 2, then x <= 5 would be true. 
 
-Logical Operators:
+=== Logical Operators:
 
  && means and.
  | | means or.
  ! means not.
 
 
-Conditional Statements:
+== Conditional Statements:
 
 var num1 = 8;
 var num2 = 8;
@@ -93,7 +93,7 @@ var num2 = 8;
 
 	}
 
-Decision Making - if/else statements.
+== Decision Making - if/else statements.
 
 if/else statements are pretty straight forward. Typically they’re used for: if something is equal to something then do this, else do this. The ‘if’ condition is a block of code that will execute if the condition is met. The ‘else’ is a block of code that executes if the condition is false. 
 
