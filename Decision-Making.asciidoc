@@ -16,11 +16,11 @@ if/else statements are pretty straight forward. Typically they’re used for: if
 
 Example:
 
-if (hour < 18 ){
-    var greeting = “Good day”;
-}else{
+  if (hour < 18 ){
+     var greeting = “Good day”;
+  }else{
     var greeting = “Good evening”;
-}
+  }
 
 
 OR
