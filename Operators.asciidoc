@@ -39,4 +39,4 @@ For an example to show these operators we’re going to use x and y for examples
  | | means or.
  ! means not.
 
-image::https://1.bp.blogspot.com/-5WsQkEnUp1c/V4C233ZF8EI/AAAAAAAADto/WEmUw3AHe7E5Td0evJ64CcrCT7tfb_VFQCLcB/s1600/de.jpg
+image::https://1.bp.blogspot.com/-5WsQkEnUp1c/V4C233ZF8EI/AAAAAAAADto/WEmUw3AHe7E5Td0evJ64CcrCT7tfb_VFQCLcB/s1600/de.jpg[width:200px]
