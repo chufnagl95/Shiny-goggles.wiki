@@ -1,4 +1,4 @@
-image::http://imgur.com/bEz89YB[width:200]
+image::[Imgur](http://i.imgur.com/bEz89YB.jpg)
 
 === Arithmetic Operators:
 
