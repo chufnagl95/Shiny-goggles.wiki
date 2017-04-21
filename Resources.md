@@ -10,7 +10,7 @@ MDN(Mozilla Developer Network) - https://developer.mozilla.org/en-US/docs/Learn/
 
 HTML Dog - http://htmldog.com/guides/javascript/
 
-https://javascript.info/ - javascript.info
+javascript.info - https://javascript.info/
 
 
 
