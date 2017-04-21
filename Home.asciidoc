@@ -16,7 +16,6 @@ For your javascript to work in your HTML file, you will either have to be writin
 To write in a script tag in the HTML file, simply just type your JS tags like this:
 	
  <script type="text/javascript">
-  
  — —— type javascript code here ———
 </script>
 
