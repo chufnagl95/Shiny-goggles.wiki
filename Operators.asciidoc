@@ -1,4 +1,4 @@
-image::https://static1.squarespace.com/static/54641761e4b074f954dd11d2/546706b0e4b09af07e4c746f/581d3b6f37c581a0038d9b6d/1478634770378/banner_blue.gif?format=2500w[width:200]
+image::http://imgur.com/bEz89YB[width:200]
 
 === Arithmetic Operators:
 
