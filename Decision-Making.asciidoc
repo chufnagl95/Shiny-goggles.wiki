@@ -32,6 +32,10 @@ OR
                console.log(“Not qualified for driving”);
       }
 
+
+image::http://i.imgur.com/pWByJI1.png[width:200px]
+
+
 If/else statements can be used for much, much though. For pictures that have links to show the image, you can use if/else statements to stay something like if the image is shown to have an option to hide the image. 
 
 Thank you for looking at my simply little tutorial for JavaScript. I’m still learning it and there’s a lot more to cover, but this was just a little basic tutorial to show you what JavaScript is like!
