@@ -1,12 +1,18 @@
 Other tutorials! :)
 
-https://www.w3schools.com/js/ - W3Schools
+W3Schools - https://www.w3schools.com/js/
 
-https://www.tutorialspoint.com/javascript/ - Tutorials Print
+Tutorials Print - https://www.tutorialspoint.com/javascript/
 
-https://www.codecademy.com/learn/javascript - Codecadamy
+Codecadamy - https://www.codecademy.com/learn/javascript
 
-https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/JavaScript_basics - MDN(Mozilla Developer Network)
+MDN(Mozilla Developer Network) - https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/JavaScript_basics
+
+HTML Dog - http://htmldog.com/guides/javascript/
+
+https://javascript.info/ - javascript.info
+
+
 
 
 
