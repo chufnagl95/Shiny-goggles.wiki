@@ -16,8 +16,8 @@ For your javascript to work in your HTML file, you will either have to be writin
 To write in a script tag in the HTML file, simply just type your JS tags like this:
 	
  <script type="text/javascript">
- — —— type javascript code here ———
-</script>
+   — —— type javascript code here ———
+ </script>
 
 To source your JS file, first make a new folder and name it ‘js’ in your main directory. This is where all your JS files go into. So you should have your index.html, then your css folder and your js folder. Inside your index.html, at the bottom right before your closing body tag, you’ll source your JS file like this:
 
