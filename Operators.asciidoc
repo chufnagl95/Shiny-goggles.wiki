@@ -1,5 +1,9 @@
 image::http://sweb2.dmit.nait.ca/chufnagl1/blue.jpg
 
+
+
+
+
 === Arithmetic Operators:
 
   + is addition
