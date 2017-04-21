@@ -1,4 +1,5 @@
 = Basic JavaScript Tutorial
+== Learn about the console, operators and decision making!
 
 
 This tutorial is going to be a quick and basic tutorial on the console, operators and decision making used in Vanilla JavaScript.
