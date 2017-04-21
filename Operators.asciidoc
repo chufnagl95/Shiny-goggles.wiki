@@ -1,5 +1,4 @@
-image::http://sweb2.dmit.nait.ca/chufnagl1/blue.jpg
-
+image::http://gallery.yopriceville.com/var/albums/Free-Clipart-Pictures/Ribbons-and-Banners-PNG/Sky_Blue_Banner_Clipart_Picture.png?m=1399672800[width:200]
 
 === Arithmetic Operators:
 
