@@ -22,7 +22,7 @@ To write in a script tag in the HTML file, simply just type your JS tags like th
 
 To source your JS file, first make a new folder and name it ‘js’ in your main directory. This is where all your JS files go into. So you should have your index.html, then your css folder and your js folder. Inside your index.html, at the bottom right before your closing body tag, you’ll source your JS file like this:
 
-<script src=“js/main.js”></script>
+  <script src=“js/main.js”></script>
 
 Now that we have our JS and HTML files set up we can have more fun with JS! Next we’re going to learn how to target items using their id’s and classes. The method ‘document.querySelector()’ is used to target a element that has that class name. If you wanted to target a <p> that had a class of paragraph from the HTML such as: <p class=“paragraph”>lorem ipsum</p> then you would use the method:
 
